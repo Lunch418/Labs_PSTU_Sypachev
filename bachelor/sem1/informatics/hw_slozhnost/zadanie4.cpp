@@ -1,17 +1,18 @@
 #include <iostream>
+#include <locale.h>
 using namespace std;
 
-// два последовательных (не вложенных) цикла: n раз + k раз -> O(n + k)
+// два цикла подряд -> O(n + k)
 void f(int n, int k)
 {
 	int a = 1;
 	for (int i = 0; i < n; i++)
 	{
-		a += i; // заглушка вместо "...." со слайда, O(1) за итерацию
+		a += i;
 	}
 	for (int i = 0; i < k; i++)
 	{
-		a += i; // заглушка вместо "...." со слайда, O(1) за итерацию
+		a += i;
 	}
 	a++;
 	cout << a;
@@ -19,7 +20,14 @@ void f(int n, int k)
 
 int main()
 {
-	f(5, 3);
+	setlocale(LC_ALL, "Russian");
+
+	int n, k;
+	cout << "Введите n и k: ";
+	cin >> n >> k;
+
+	f(n, k);
 	cout << endl;
+
 	return 0;
 }

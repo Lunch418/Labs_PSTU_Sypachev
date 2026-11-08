@@ -1,7 +1,8 @@
 #include <iostream>
+#include <locale.h>
 using namespace std;
 
-// вложенный цикл: внешний n раз, внутренний всегда 10 раз -> O(10n) = O(n)
+// внутренний цикл всегда 10 раз -> O(n)
 void printStars(int n)
 {
 	int count = 0;
@@ -17,7 +18,14 @@ void printStars(int n)
 
 int main()
 {
-	printStars(5);
+	setlocale(LC_ALL, "Russian");
+
+	int n;
+	cout << "Введите n: ";
+	cin >> n;
+
+	printStars(n);
 	cout << endl;
+
 	return 0;
 }

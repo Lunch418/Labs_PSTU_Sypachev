@@ -1,7 +1,8 @@
 #include <iostream>
+#include <locale.h>
 using namespace std;
 
-// рекурсия: n вызовов до остановки -> O(n) по времени и O(n) по памяти (стек вызовов)
+// n вызовов -> O(n)
 void countdown(int n)
 {
 	if (n <= 0)
@@ -12,7 +13,14 @@ void countdown(int n)
 
 int main()
 {
-	countdown(5);
+	setlocale(LC_ALL, "Russian");
+
+	int n;
+	cout << "Введите n: ";
+	cin >> n;
+
+	countdown(n);
 	cout << endl;
+
 	return 0;
 }
