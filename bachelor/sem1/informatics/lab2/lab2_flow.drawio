@@ -1,0 +1,25 @@
+<mxfile><diagram name="d"><mxGraphModel dx="900" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Начало" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="275" y="20" width="170" height="55" as="geometry"/></mxCell>
+<mxCell id="n2" value="int main()" style="shape=process;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="250" y="100" width="220" height="55" as="geometry"/></mxCell>
+<mxCell id="n4" value="double sum = 0;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="130.0" y="215" width="460" height="45" as="geometry"/></mxCell>
+<mxCell id="n6" value="for (n = 1; n &lt;= 7; n++)" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fontSize=14;fixedSize=1;size=18;" vertex="1" parent="1"><mxGeometry x="180" y="295" width="360" height="65" as="geometry"/></mxCell>
+<mxCell id="n8" value="an = n*n * exp(-sqrt(n));
+sum += an;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="130.0" y="395" width="460" height="55" as="geometry"/></mxCell>
+<mxCell id="n11" value="cout &lt;&lt; &quot;sum = &quot; &lt;&lt; sum &lt;&lt; endl;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=14;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="130.0" y="485" width="460" height="45" as="geometry"/></mxCell>
+<mxCell id="n13" value="return 0;" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="275" y="565" width="170" height="55" as="geometry"/></mxCell>
+<mxCell id="n15" value="Конец" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="275" y="690" width="170" height="55" as="geometry"/></mxCell>
+<mxCell id="incbox" value="#include &amp;lt;iostream&amp;gt;&lt;br&gt;#include &amp;lt;cmath&amp;gt;&lt;br&gt;&lt;br&gt;using namespace std;" style="shape=partialRectangle;whiteSpace=wrap;html=1;right=0;align=left;spacingLeft=12;fontSize=13;fontFamily=Courier New;" vertex="1" parent="1"><mxGeometry x="700" y="20" width="320" height="80" as="geometry"/></mxCell>
+<mxCell id="n3" style="html=1;fontSize=14;fontStyle=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="n5" value="{" style="html=1;fontSize=14;fontStyle=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n2" target="n4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="n7" style="html=1;fontSize=14;fontStyle=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n4" target="n6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="n9" value="{  1" style="html=1;fontSize=14;fontStyle=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n6" target="n8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="n10" value="}" style="html=1;fontSize=14;fontStyle=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="n8" target="n6"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="100" y="422"/><mxPoint x="100" y="283"/></Array></mxGeometry></mxCell>
+<mxCell id="n12" value="0" style="html=1;fontSize=14;fontStyle=1;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="n6" target="n11"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="690" y="327.5"/><mxPoint x="690" y="507"/></Array></mxGeometry></mxCell>
+<mxCell id="n14" value="}" style="html=1;fontSize=14;fontStyle=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n11" target="n13"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="n16" value="}" style="html=1;fontSize=14;fontStyle=1;edgeStyle=orthogonalEdgeStyle;rounded=0;" edge="1" parent="1" source="n13" target="n15"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+<mxCell id="dedge" style="html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="n1" target="incbox"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root>
+</mxGraphModel></diagram></mxfile>

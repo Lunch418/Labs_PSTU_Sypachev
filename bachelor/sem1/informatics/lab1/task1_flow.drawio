@@ -1,0 +1,40 @@
+<mxfile><diagram name="task1"><mxGraphModel dx="900" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="2000" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Начало" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="175.0" y="40" width="170" height="60" as="geometry"/></mxCell>
+<mxCell id="n2" value="int main()" style="shape=process;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="150.0" y="170" width="220" height="60" as="geometry"/></mxCell>
+<mxCell id="n4" value="setlocale(LC_ALL, &quot;Russian&quot;);" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="20.0" y="300" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n6" value="float af, bf;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="20.0" y="430" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n8" value="cout &lt;&lt; &quot;Введите a и b (float): &quot;;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="560" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n10" value="cin &gt;&gt; af &gt;&gt; bf;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="690" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n12" value="numf = pow(af-bf,3) - (pow(af,3) - 3*af*af*bf);
+denf = pow(bf,3) - 3*af*bf*bf;
+resf = numf / denf;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="20.0" y="820" width="480" height="102" as="geometry"/></mxCell>
+<mxCell id="n14" value="double ad, bd;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="20.0" y="992" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n16" value="cout &lt;&lt; &quot;Введите a и b (double): &quot;;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="1122" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n18" value="cin &gt;&gt; ad &gt;&gt; bd;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="1252" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n20" value="numd = pow(ad-bd,3) - (pow(ad,3) - 3*ad*ad*bd);
+dend = pow(bd,3) - 3*ad*bd*bd;
+resd = numd / dend;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="20.0" y="1382" width="480" height="102" as="geometry"/></mxCell>
+<mxCell id="n22" value="cout &lt;&lt; &quot;float: &quot; &lt;&lt; resf &lt;&lt; endl;
+cout &lt;&lt; &quot;double: &quot; &lt;&lt; resd &lt;&lt; endl;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="1554" width="480" height="78" as="geometry"/></mxCell>
+<mxCell id="n24" value="return 0;" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="175.0" y="1702" width="170" height="60" as="geometry"/></mxCell>
+<mxCell id="n26" value="Конец" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="175.0" y="1832" width="170" height="60" as="geometry"/></mxCell>
+<mxCell id="incbox" value="#include &amp;lt;iostream&amp;gt;&lt;br&gt;#include &amp;lt;cmath&amp;gt;&lt;br&gt;#include &amp;lt;locale.h&amp;gt;&lt;br&gt;&lt;br&gt;using namespace std;" style="shape=partialRectangle;whiteSpace=wrap;html=1;right=0;align=left;spacingLeft=12;fontSize=13;fontFamily=Courier New;" vertex="1" parent="1"><mxGeometry x="560" y="30" width="320" height="90" as="geometry"/></mxCell>
+<mxCell id="n3" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n5" value="{" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n2" target="n4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n7" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n4" target="n6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n9" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n6" target="n8"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n11" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n8" target="n10"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n13" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n10" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n15" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n12" target="n14"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n17" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n14" target="n16"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n19" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n16" target="n18"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n21" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n18" target="n20"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n23" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n20" target="n22"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n25" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n22" target="n24"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n27" value="}" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n24" target="n26"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dedge" style="html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="n1" target="incbox"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root>
+</mxGraphModel></diagram></mxfile>

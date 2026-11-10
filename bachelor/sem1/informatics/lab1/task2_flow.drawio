@@ -1,0 +1,43 @@
+<mxfile><diagram name="task2"><mxGraphModel dx="900" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="2600" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="n1" value="Начало" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="175.0" y="40" width="170" height="60" as="geometry"/></mxCell>
+<mxCell id="n2" value="int main()" style="shape=process;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="150.0" y="170" width="220" height="60" as="geometry"/></mxCell>
+<mxCell id="n4" value="setlocale(LC_ALL, &quot;Russian&quot;);" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="20.0" y="300" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n6" value="int n, m;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="20.0" y="430" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n8" value="cout &lt;&lt; &quot;Введите n и m: &quot;;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="560" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n10" value="cin &gt;&gt; n &gt;&gt; m;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="690" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n12" value="r1 = --m - ++n;" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="20.0" y="820" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n14" value="cout &lt;&lt; &quot;1) --m - ++n = &quot; &lt;&lt; r1 &lt;&lt; endl;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="950" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n16" value="cout &lt;&lt; &quot;Введите n и m: &quot;;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="1080" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n18" value="cin &gt;&gt; n &gt;&gt; m;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="1210" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n20" value="r2 = (m*n &lt; n++);" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="20.0" y="1340" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n22" value="cout &lt;&lt; &quot;2) m*n &lt; n++ = &quot; &lt;&lt; r2 &lt;&lt; endl;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="1470" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n24" value="cout &lt;&lt; &quot;Введите n и m: &quot;;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="1600" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n26" value="cin &gt;&gt; n &gt;&gt; m;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="1730" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n28" value="r3 = (n-- &gt; m++);" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="20.0" y="1860" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n30" value="cout &lt;&lt; &quot;3) n-- &gt; m++ = &quot; &lt;&lt; r3 &lt;&lt; endl;" style="shape=parallelogram;whiteSpace=wrap;html=1;fontSize=15;perimeter=parallelogramPerimeter;fixedSize=1;size=20;" vertex="1" parent="1"><mxGeometry x="20.0" y="1990" width="480" height="60" as="geometry"/></mxCell>
+<mxCell id="n32" value="return 0;" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="175.0" y="2120" width="170" height="60" as="geometry"/></mxCell>
+<mxCell id="n34" value="Конец" style="ellipse;whiteSpace=wrap;html=1;fontSize=16;" vertex="1" parent="1"><mxGeometry x="175.0" y="2250" width="170" height="60" as="geometry"/></mxCell>
+<mxCell id="incbox" value="#include &amp;lt;iostream&amp;gt;&lt;br&gt;#include &amp;lt;locale.h&amp;gt;&lt;br&gt;&lt;br&gt;using namespace std;" style="shape=partialRectangle;whiteSpace=wrap;html=1;right=0;align=left;spacingLeft=12;fontSize=13;fontFamily=Courier New;" vertex="1" parent="1"><mxGeometry x="560" y="30" width="320" height="80" as="geometry"/></mxCell>
+<mxCell id="n3" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n1" target="n2"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n5" value="{" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n2" target="n4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n7" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n4" target="n6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n9" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n6" target="n8"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n11" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n8" target="n10"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n13" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n10" target="n12"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n15" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n12" target="n14"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n17" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n14" target="n16"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n19" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n16" target="n18"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n21" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n18" target="n20"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n23" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n20" target="n22"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n25" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n22" target="n24"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n27" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n24" target="n26"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n29" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n26" target="n28"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n31" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n28" target="n30"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n33" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n30" target="n32"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="n35" value="}" style="html=1;fontSize=14;fontStyle=1;" edge="1" parent="1" source="n32" target="n34"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dedge" style="html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="n1" target="incbox"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root>
+</mxGraphModel></diagram></mxfile>
